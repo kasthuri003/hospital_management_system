@@ -1,0 +1,3 @@
+101|Tharu|0762920381|tharu@gmail.com|Jaffna|22|None
+102|Ben|0789635878|ben@gmail.com|kandy|23|none
+103|Kevin|0795632589|kevin@gmail.com|jaffna|25|old
